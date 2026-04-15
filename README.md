@@ -1,4 +1,4 @@
-# W4-IN--350762-2026
+# W4-INZ-350762-2026
 Pliki istalacyjne pracy inżynierskiej
 
 frontend/ – skompilowana aplikacja kliencka Angular,
